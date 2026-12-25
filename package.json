@@ -1,0 +1,15 @@
+{
+  "name": "clamp-zoom-check",
+  "version": "1.0.0",
+  "description": "Find CSS font sizes that cannot reach 200% zoom (WCAG 1.4.4)",
+  "type": "module",
+  "bin": { "clamp-zoom-check": "bin/clamp-zoom-check.js" },
+  "exports": "./src/check.js",
+  "files": ["bin", "src"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=22" },
+  "keywords": ["css", "clamp", "accessibility", "wcag", "fluid-typography"],
+  "author": "Vinay Kumar",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/vinay-tr/clamp-zoom-check.git" }
+}
