@@ -1,0 +1,8 @@
+/* Every font size here fails somewhere between 320px and 1920px. */
+.hero { font-size: 5vw; }
+
+/* The example from Max Barvian's Smashing Magazine article. */
+.barvian { font-size: clamp(16px, 5.33px + 3.33vw, 48px); }
+
+.title { font-size: clamp(1rem, 6vw, 4rem); }
+.lead { font-size: calc(0.25rem + 3vw); }

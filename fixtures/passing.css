@@ -1,0 +1,6 @@
+/* Every font size here can grow to 200% or more. */
+body { font-size: 100%; }
+h1 { font-size: clamp(1.5rem, 1rem + 2vw, 3rem); }
+h2 { font-size: clamp(1rem, 0.5rem + 2.5vw, 2.5rem); } /* exactly 2.5x */
+small { font-size: 0.875rem; }
+.fluid { font: 700 clamp(1rem, 0.9rem + 0.5vw, 1.25rem)/1.5 system-ui, sans-serif; }
